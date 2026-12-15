@@ -1,0 +1,15 @@
+# Bytecode & caches
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Virtual environments
+.venv/
+venv/
+.venv_TP1/
+
+# Data, logs & secrets
+data/
+*.log
+*.env
+secrets/
