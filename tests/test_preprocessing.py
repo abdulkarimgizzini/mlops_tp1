@@ -1,4 +1,5 @@
 import pytest
+
 from src.preprocessing import clean_prices, normalize_value
 
 
